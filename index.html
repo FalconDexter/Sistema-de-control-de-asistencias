@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colegio Militar Coronel Milton Antonio Cabrera</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <!-- Librería para carrusel -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+    <!-- Encabezado con logo y escudo -->
+    <header class="header">
+        <img src="img/logo.png" alt="Logo Colegio" class="logo">
+        <h1>Colegio Militar Coronel Milton Antonio Cabrera</h1>
+        <img src="img/escudo.png" alt="Escudo Colegio" class="escudo">
+    </header>
+
+    <!-- Carrusel de imágenes -->
+    <section class="carrusel">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/foto1.jpeg" alt="Imagen 1"></div>
+                <div class="swiper-slide"><img src="img/foto2.jpeg" alt="Imagen 2"></div>
+                <div class="swiper-slide"><img src="img/foto3.jpeg" alt="Imagen 3"></div>
+            </div>
+            <!-- Botones de navegación -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="DISCIPLINA">Disciplina</a></li>
+            <li><a href="HONOR">Honor</a></li>
+            <li><a href="Sabiduría">Sabiduría</a></li>
+            <li><a href="Integridad">Integridad</a></li>
+        </ul>
+    </nav>
+
+    <!-- Secciones principales -->
+    <main>
+        <div class="grid"></div>
+
+        <section id="DISCIPLINA">
+            <h2>Disciplina</h2>
+            <p>Conjunto de reglas (de forma y fondo) de comportamiento para mantener el orden y la subordinación entre la comunidad educativa del colegio militar y dar fiel cumplimiento a las leyes establecidas para la convivencia estudiantil. Mediante este valor el joven o señorita cadete tendrá la facultad de saber mandar y saber obedecer. La disciplina ayuda al joven o señorita cadete a dirigir su vida y alcanzar su felicidad. La disciplina NO es una restricción arbitraria de la libertad por parte de las autoridades, sino el camino para hacer buen uso de la libertad, es el resultado de hábitos efectivos para una vida sana y exitosa.</p>
+        </section>
+
+        <section id="HONOR">
+            <h2>Honor</h2>
+            <p>El honor es una cualidad moral que deberá de llevar al joven o señorita cadete a cumplir con sus deberes propios respecto a sus superiores, compañeros y así mismo. Se trata de un concepto ideológico que justifica conductas y explica relaciones sociales.</p>
+        </section>
+
+        <section id="SABIDURÍA">
+            <h2>Sabiduría</h2>
+            <p>La sabiduría es una habilidad que se desarrolla con la aplicación de la inteligencia en la experiencia propia, obteniendo conclusiones que nos dan un mayor entendimiento, que a su vez nos capacitan para reflexionar, sacando conclusiones que nos dan discernimiento de la verdad, lo bueno y lo malo. En la sabiduría se destaca el juicio sano basado en conocimiento y entendimiento; la aptitud de valerse del conocimiento con éxito, y el entendimiento para resolver problemas, evitar o impedir peligros, alcanzar ciertas metas, o aconsejar a otros.</p>
+        </section>
+
+        <section id="INTEGRIDAD">
+            <h2>Integridad</h2>
+            <p>La integridad es actuar siempre de forma correcta, (significa que debemos hacer lo correcto para nosotros), una persona íntegra actúa de acuerdo a principios. Todos los seres humanos tenemos derecho a la integridad tanto física como moral; la integridad es aquello que no nos deja quedarnos en un mismo lugar sino que nos motiva a seguir adelante haciendo las cosas lo mejor que podamos a no darnos por vencidos.</p>
+        </section>
+    </main>
+
+    <!-- Íconos de accesos rápidos -->
+    <footer>
+        <h3>Accesos rápidos</h3>
+        <div class="iconos">
+            <a href="nomina.html"><img src="img/icon_nomina.png" alt="Nómina"><p>Nómina Institucional</p></a>
+            <a href="asistencias.html"><img src="img/icon_asistencias.png" alt="Asistencias"><p>Asistencia Diaria</p></a>
+            <a href="graficas.html"><img src="img/icon_graficas.png" alt="Gráficas"><p>Gráficas de Asistencias</p></a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+</body>
+
